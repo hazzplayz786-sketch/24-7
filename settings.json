@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "Subscribe to ApexLive",
-        "Subscribe to ApexLive!",
-        "Subscribe to ApexLive!"
+        "&bSubscribe to ApexLive",
+        "&bSubscribe to ApexLive!",
+        "&bSubscribe to ApexLive!"
       ]
     },
     "chat-log": true,
